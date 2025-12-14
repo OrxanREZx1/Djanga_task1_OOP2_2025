@@ -1,0 +1,26 @@
+{% extends "base.html" %}
+{% block content %}
+<h2>Book: {{ car.make }} {{ car.model }} ({{ car.year }})</h2>
+<form method="post" class="mt-3">
+  {% csrf_token %}
+  <div class="row g-3">
+    <div class="col-md-6">
+      <label class="form-label">Your name</label>
+      {{ form.customer_name }}
+    </div>
+    <div class="col-md-6">
+      <label class="form-label">Email</label>
+      {{ form.customer_email }}
+    </div>
+    <div class="col-md-6">
+      <label class="form-label">Start date</label>
+      {{ form.start_date }}
+    </div>
+    <div class="col-md-6">
+      <label class="form-label">End date</label>
+      {{ form.end_date }}
+    </div>
+  </div>
+  <button class="btn btn-primary mt-3">Confirm Booking</button>
+</form>
+{% endblock %}

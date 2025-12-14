@@ -1,0 +1,16 @@
+{% extends "base.html" %}
+{% block content %}
+<div class="row">
+  <div class="col-md-6">
+    {% if car.image %}
+      <img src="{{ car.image.url }}" class="img-fluid rounded" alt="{{ car }}">
+    {% endif %}
+  </div>
+  <div class="col-md-6">
+    <h2>{{ car.make }} {{ car.model }} ({{ car.year }})</h2>
+    <p>Daily rate: <strong>${{ car.daily_rate }}</strong></p>
+    <a class="btn btn-success" href="{% url 'booking_create' car.pk %}">Book this car</a>
+    <a class="btn btn-outline-secondary" href="{% url 'car_list' %}">Back</a>
+  </div>
+</div>
+{% endblock %}

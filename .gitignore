@@ -1,0 +1,132 @@
+# ========================
+# Python
+# ========================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# ========================
+# Virtual Environment
+# ========================
+venv/
+env/
+.venv/
+.env/
+ENV/
+env.bak/
+venv.bak/
+
+# ========================
+# Django
+# ========================
+*.log
+*.pot
+*.pyc
+db.sqlite3
+*.sqlite3
+backend/media/
+backend/staticfiles/
+backend/static/collected/
+
+# Local settings
+local_settings.py
+*.local.py
+
+# ========================
+# Environment Variables
+# ========================
+.env
+.env.local
+.env.production
+.env.*.local
+*.env
+
+# ========================
+# IDE / Editors
+# ========================
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+.project
+.pydevproject
+.settings/
+*.sublime-project
+*.sublime-workspace
+
+# ========================
+# Cursor IDE
+# ========================
+.cursor/
+
+# ========================
+# OS Generated Files
+# ========================
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+desktop.ini
+
+# ========================
+# Testing / Coverage
+# ========================
+htmlcov/
+.tox/
+.nox/
+.coverage
+.coverage.*
+.cache
+nosetests.xml
+coverage.xml
+*.cover
+*.py,cover
+.hypothesis/
+.pytest_cache/
+pytest_cache/
+
+# ========================
+# Jupyter Notebooks
+# ========================
+.ipynb_checkpoints/
+
+# ========================
+# Secrets / Keys
+# ========================
+*.pem
+*.key
+secrets.json
+credentials.json
+
+# ========================
+# Misc
+# ========================
+*.bak
+*.tmp
+*.temp
+*.old
+.mypy_cache/
+.dmypy.json
+dmypy.json
+

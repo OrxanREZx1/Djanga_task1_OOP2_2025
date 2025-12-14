@@ -1,0 +1,22 @@
+{% extends "base.html" %}
+{% block content %}
+<h1 class="mb-3">Available Cars</h1>
+<div class="row g-3">
+  {% for car in cars %}
+  <div class="col-md-4">
+    <div class="card h-100">
+      {% if car.image %}
+        <img src="{{ car.image.url }}" class="card-img-top" alt="{{ car }}">
+      {% endif %}
+      <div class="card-body">
+        <h5 class="card-title">{{ car.make }} {{ car.model }} ({{ car.year }})</h5>
+        <p class="card-text">Daily rate: ${{ car.daily_rate }}</p>
+        <a class="btn btn-primary" href="{% url 'car_detail' car.pk %}">View</a>
+      </div>
+    </div>
+  </div>
+  {% empty %}
+  <p>No cars yet. Add some in the admin.</p>
+  {% endfor %}
+</div>
+{% endblock %}
